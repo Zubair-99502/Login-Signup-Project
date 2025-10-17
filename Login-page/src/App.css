@@ -1,0 +1,104 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-color: #0C67A0; /* Background Blue */
+}
+
+.container {
+  /* Items ko upar-neeche (column) mein rakhenge */
+  display: flex;
+  flex-direction: column; 
+  justify-content: center;
+  align-items: center;
+}
+
+/* --- Form Toggle (Login/SignUp Buttons Ka Container) --- */
+.form-toggle {
+  display: flex;
+  justify-content: center; 
+  gap: 10px; /* Buttons ke beech thoda faasla */
+  
+  /* Buttons ke container ko white box ka look diya gaya hai */
+  background-color: white; 
+  padding: 8px 15px; /* Box ke andar faasla */
+  border-radius: 8px; /* Box ke gol kinare */
+  
+  /* Halka sa shadow jo tasveer mein dikh raha hai */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+  
+  /* Is box ko neeche form-container se dur rakhenge */
+  margin-bottom: 30px; 
+}
+
+.form-toggle button {
+  width: 110px; /* Button ki chourai */
+  padding: 8px;
+  /* Default button transparent background rakha */
+  background-color: transparent; 
+  color: #033452; /* Default text color */
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 6px; /* Button ke apne gol kinare */
+  transition: background-color 0.2s, color 0.2s;
+}
+
+/* --- Active Button Ka Style (Dark Blue) --- */
+.form-toggle .active {
+  background-color: #033452; /* Active button ka dark blue */
+  color: white; 
+  font-weight: 600;
+}
+
+/* --- Form Container (Jismein Inputs Honge) --- */
+.form-container {
+  /* Tasveer mein form-container tabs wale box se alag hai */
+  background-color: white;
+  padding: 30px; /* Form ke andar accha faasla */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+  width: 300px; /* Form ki chourai */
+}
+
+
+/* --- Baaki Form Elements --- */
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form h2 {
+  margin-bottom: 20px;
+}
+
+.form input {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.form button {
+  padding: 10px;
+  background-color:#033452;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form a {
+  color: #007bff;
+  text-decoration: none;
+  margin-bottom: 10px;
+  text-align: right;
+}
+
+.form p {
+  text-align: center;
+}
